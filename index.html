@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTrend AI | Futuro del Desarrollo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Web<span>Trend</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#tendencias">Tendencias</a></li>
+            <li><a href="#ia-section">IA Lab</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Alumno: José Ramón Quinto Crespo</h1>
+            <h1 class="reveal">El Futuro de la Web es <span class="gradient-text">Inteligente</span></h1>
+            <p>Explora las últimas tendencias en programación y cómo la IA está redefiniendo el código.</p>
+            <a href="#tendencias" class="btn-primary">Descubrir Tendencias</a>
+        </div>
+    </header>
+
+    <section id="tendencias" class="section">
+        <h2 class="section-title">Tendencias 2026</h2>
+        <div class="grid">
+            <div class="card reveal">
+                <h3>Edge Computing</h3>
+                <p>Carga instantánea procesando datos más cerca del usuario.</p>
+            </div>
+
+            <div class="card reveal">
+                <h3>WebAssembly (WASM)</h3>
+                <p>Rendimiento de nivel nativo directamente en el navegador.</p>
+            </div>
+            <div class="card reveal">
+                <h3>Componentes Adaptativos</h3>
+                <p>Interfaces que cambian según el comportamiento del usuario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ia-section" class="section ia-container">
+        <div class="ia-box">
+            <h2>Asistente IA Integrado</h2>
+            <p>Pregunta sobre cualquier tecnología y nuestra IA (simulada) te responderá.</p>
+            <div id="chat-window" class="chat-window">
+                <div class="msg bot">Hola, soy WebBot. ¿Qué tendencia te interesa hoy?</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Escribe 'React', 'IA' o 'Futuro'...">
+                <button id="send-btn">Consultar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <h2>Formulario de Contacto</h2>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+        </form>
+        <div id="form-status"></div>
+    </section>
+
+    <footer id="contacto">
+        <p>&copy; 2026 WebTrend AI - Innovación constante</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
